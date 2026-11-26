@@ -1,31 +1,26 @@
-# Bunny Hop Academy
+# Strafemaster
 
-A bhop / air-strafe trainer that runs in the Android and browser. Built for phones
+Strafemaster is an Android game focused on bhop and air-strafing movement.
 
-TikTok: [@strafemasterrss](https://www.tiktok.com/@strafemasterrss)
+## About
 
-## Running it
+Practice your movement, improve your timing, and work on smoother strafes.
+Built for mobile players.
 
-It's a single html file, so just open `Bunny_Hop_Academy.html` in your browser. three.js is loaded from cdnjs, so you need to be online. On a phone it asks you to turn it landscape.
+## Platform
 
-## Controls
+- Android
 
-Phone: drag the right side of the screen to look around. Hold the joystick toward A or D and turn your view the same way to build speed. Hold the jump button to auto-hop.
+## Installation
 
-Desktop: WASD, space, and drag the mouse to look.
+Download the APK provided with the release and install it on your Android device.
 
-## What's in it
+## Credits
 
-- Movement presets: Half-Life 1, Half-Life 2, CS 1.6, CS:GO, CS2, Left 4 Dead, Left 4 Dead 2
-- 3 maps: Zigzag Needles, Narrow Maze, Zigzag Needles II
-- Settings for FOV, sensitivity, crosshair, motion blur, knife viewmodel, joystick and jump button size/opacity. You can also drag the buttons wherever you want them.
-
-Settings and best times are saved in localStorage (`bh3`), so clearing site data wipes them.
-
-## Assets
-
-The sky texture is from Left 4 Dead (c4m4) and the knife viewmodel was converted from an .fbx. Those aren't covered by the MIT license, they belong to whoever made them. If you fork this or put it online, swap them for your own or check the original licenses first. Not affiliated with Valve.
+Created by Strafemaster.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). If you use this in a video or a project, a shoutout to my TikTok is appreciated, but you don't have to.
+All Rights Reserved. No permission is granted to copy, modify, distribute,
+or use this software without prior written permission from the copyright holder.
+See the `LICENSE` file.
